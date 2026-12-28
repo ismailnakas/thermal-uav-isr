@@ -1,0 +1,26 @@
+# LWIR Thermal Domain-Tuned Hyperparameters for UAV Air-to-Ground Small Target Detection
+# Physics rationale:
+# - hsv_h=0.0, hsv_s=0.0: Single-channel LWIR intensity has no chromaticity; RGB color jitter introduces train/test shift.
+# - hsv_v=0.25: Simulates uncooled VOx microbolometer Automatic Gain Control (AGC) & ambient thermal drift.
+# - flipud=0.15, degrees=8.0: Exploits high-depression (50°-90° nadir) aerial rotational invariance.
+# - mosaic=1.0, close_mosaic=15: Boosts small-target density early, then calibrates P2/4 regression on native frames.
+
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.25
+degrees: 8.0
+translate: 0.10
+scale: 0.45
+shear: 0.0
+perspective: 0.0
+flipud: 0.15
+fliplr: 0.50
+mosaic: 1.0
+mixup: 0.0
+copy_paste: 0.0
+close_mosaic: 15
+cos_lr: true
+warmup_epochs: 3.0
+box: 7.5
+cls: 0.6
+dfl: 1.5

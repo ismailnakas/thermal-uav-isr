@@ -1,0 +1,155 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "models": {
+    "yolo11n_baseline": {
+      "resolution_hw": [
+        512,
+        640
+      ],
+      "onnx_files": {
+        "opset12_jetson_nano": "weights/onnx/yolo11n_baseline_jetson_nano_512x640_opset12.onnx",
+        "opset17_orin_gpu": "weights/onnx/yolo11n_baseline_orin_gpu_512x640_opset17.onnx"
+      },
+      "parity_opset12": {
+        "output_shape": [
+          1,
+          8,
+          6720
+        ],
+        "max_abs_diff": 0.000793,
+        "mean_abs_diff": 9.7e-06,
+        "cosine_similarity": 0.9999999
+      },
+      "parity_opset17": {
+        "output_shape": [
+          1,
+          8,
+          6720
+        ],
+        "max_abs_diff": 0.000793,
+        "mean_abs_diff": 9.7e-06,
+        "cosine_similarity": 0.9999999
+      },
+      "pytorch_fp32": {
+        "mean_ms": 8.859,
+        "p50_ms": 8.632,
+        "p95_ms": 10.54,
+        "fps": 112.9
+      },
+      "pytorch_fp16": {
+        "mean_ms": 11.312,
+        "p50_ms": 11.224,
+        "p95_ms": 12.915,
+        "fps": 88.4
+      },
+      "onnxruntime_gpu": {
+        "provider": "CUDAExecutionProvider",
+        "size_mb": 10.14,
+        "mean_ms": 3.289,
+        "p50_ms": 3.157,
+        "p95_ms": 4.167,
+        "fps": 304.0
+      }
+    },
+    "yolo11n_p2_edge": {
+      "resolution_hw": [
+        512,
+        640
+      ],
+      "onnx_files": {
+        "opset12_jetson_nano": "weights/onnx/yolo11n_p2_edge_jetson_nano_512x640_opset12.onnx",
+        "opset17_orin_gpu": "weights/onnx/yolo11n_p2_edge_orin_gpu_512x640_opset17.onnx"
+      },
+      "parity_opset12": {
+        "output_shape": [
+          1,
+          8,
+          27200
+        ],
+        "max_abs_diff": 0.000214,
+        "mean_abs_diff": 4.2e-06,
+        "cosine_similarity": 1.0000001
+      },
+      "parity_opset17": {
+        "output_shape": [
+          1,
+          8,
+          27200
+        ],
+        "max_abs_diff": 0.000214,
+        "mean_abs_diff": 4.2e-06,
+        "cosine_similarity": 1.0000001
+      },
+      "pytorch_fp32": {
+        "mean_ms": 13.714,
+        "p50_ms": 13.916,
+        "p95_ms": 18.256,
+        "fps": 72.9
+      },
+      "pytorch_fp16": {
+        "mean_ms": 15.218,
+        "p50_ms": 14.098,
+        "p95_ms": 20.804,
+        "fps": 65.7
+      },
+      "onnxruntime_gpu": {
+        "provider": "CUDAExecutionProvider",
+        "size_mb": 10.78,
+        "mean_ms": 4.39,
+        "p50_ms": 4.257,
+        "p95_ms": 5.232,
+        "fps": 227.8
+      }
+    },
+    "yolo11s_p2_highres": {
+      "resolution_hw": [
+        640,
+        768
+      ],
+      "onnx_files": {
+        "opset12_jetson_nano": "weights/onnx/yolo11s_p2_highres_jetson_nano_640x768_opset12.onnx",
+        "opset17_orin_gpu": "weights/onnx/yolo11s_p2_highres_orin_gpu_640x768_opset17.onnx"
+      },
+      "parity_opset12": {
+        "output_shape": [
+          1,
+          8,
+          40800
+        ],
+        "max_abs_diff": 0.000214,
+        "mean_abs_diff": 4.2e-06,
+        "cosine_similarity": 1.0
+      },
+      "parity_opset17": {
+        "output_shape": [
+          1,
+          8,
+          40800
+        ],
+        "max_abs_diff": 0.000214,
+        "mean_abs_diff": 4.2e-06,
+        "cosine_similarity": 1.0
+      },
+      "pytorch_fp32": {
+        "mean_ms": 10.77,
+        "p50_ms": 10.155,
+        "p95_ms": 16.308,
+        "fps": 92.8
+      },
+      "pytorch_fp16": {
+        "mean_ms": 13.188,
+        "p50_ms": 12.79,
+        "p95_ms": 15.737,
+        "fps": 75.8
+      },
+      "onnxruntime_gpu": {
+        "provider": "CUDAExecutionProvider",
+        "size_mb": 37.37,
+        "mean_ms": 7.095,
+        "p50_ms": 7.044,
+        "p95_ms": 7.696,
+        "fps": 140.9
+      }
+    }
+  }
+}

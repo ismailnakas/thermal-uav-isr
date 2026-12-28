@@ -1,0 +1,27 @@
+# Bytecode & Python packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Raw & processed datasets (download via Kaggle / prepare_dataset.py)
+iha-dataset/
+datasets/
+
+# Training logs & intermediate scratch checkpoints
+runs/
+yolo11n.pt
+yolo11s.pt
+yolo26n.pt
+
+# TensorRT hardware-specific serialized engines & INT8 calibration cache
+*.engine
+*.cache
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

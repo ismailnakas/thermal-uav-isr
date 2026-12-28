@@ -1,0 +1,367 @@
+{
+  "models": {
+    "yolo11n_baseline": {
+      "imgsz": 640,
+      "parameters": 2605612,
+      "official_yolo_test": {
+        "map50": 0.8744,
+        "map50_95": 0.5699,
+        "precision": 0.885,
+        "recall": 0.844,
+        "per_class_ap50": {
+          "Person": 0.9159,
+          "Car": 0.9682,
+          "Bicycle": 0.9134,
+          "OtherVehicle": 0.7001
+        }
+      },
+      "ignore_aware_operational": {
+        "map50": 0.8698,
+        "recall_at_conf25": 0.922
+      },
+      "by_altitude": {
+        "60": {
+          "frames": 170,
+          "map50": 0.8023,
+          "recall25": 0.9445
+        },
+        "70": {
+          "frames": 56,
+          "map50": 0.9093,
+          "recall25": 0.8801
+        },
+        "80": {
+          "frames": 52,
+          "map50": 0.9526,
+          "recall25": 0.9578
+        },
+        "90": {
+          "frames": 27,
+          "map50": 0.9162,
+          "recall25": 0.8911
+        },
+        "100": {
+          "frames": 49,
+          "map50": 0.841,
+          "recall25": 0.8562
+        },
+        "110": {
+          "frames": 60,
+          "map50": 0.9286,
+          "recall25": 0.912
+        },
+        "120": {
+          "frames": 78,
+          "map50": 0.7823,
+          "recall25": 0.9347
+        },
+        "130": {
+          "frames": 79,
+          "map50": 0.9286,
+          "recall25": 0.935
+        }
+      },
+      "by_scale": {
+        "tiny_lt16px": {
+          "map50": 0.3908,
+          "recall25": 0.8835
+        },
+        "small_16_32px": {
+          "map50": 0.763,
+          "recall25": 0.9098
+        },
+        "medium_ge32px": {
+          "map50": 0.6709,
+          "recall25": 0.9686
+        }
+      },
+      "by_period": {
+        "Day": {
+          "frames": 183,
+          "map50": 0.7865,
+          "recall25": 0.886
+        },
+        "Night": {
+          "frames": 388,
+          "map50": 0.9479,
+          "recall25": 0.9334
+        }
+      },
+      "envelope_heatmap": {
+        "altitude_bands": [
+          "Low (60-70m)",
+          "Medium (80-100m)",
+          "High (110-130m)"
+        ],
+        "angle_bands": [
+          "Oblique (30\u00b0-40\u00b0)",
+          "Mid-Pitch (50\u00b0-60\u00b0)",
+          "Near-Nadir (70\u00b0-90\u00b0)"
+        ],
+        "matrix": [
+          [
+            0.9155,
+            0.7822,
+            0.9289
+          ],
+          [
+            0.7915,
+            0.921,
+            0.9099
+          ],
+          [
+            0.9337,
+            0.9673,
+            0.8443
+          ]
+        ]
+      }
+    },
+    "yolo11n_p2_edge": {
+      "imgsz": 640,
+      "parameters": 2667216,
+      "official_yolo_test": {
+        "map50": 0.8615,
+        "map50_95": 0.5592,
+        "precision": 0.8431,
+        "recall": 0.8286,
+        "per_class_ap50": {
+          "Person": 0.9235,
+          "Car": 0.9699,
+          "Bicycle": 0.8951,
+          "OtherVehicle": 0.6575
+        }
+      },
+      "ignore_aware_operational": {
+        "map50": 0.8484,
+        "recall_at_conf25": 0.928
+      },
+      "by_altitude": {
+        "60": {
+          "frames": 170,
+          "map50": 0.7921,
+          "recall25": 0.9482
+        },
+        "70": {
+          "frames": 56,
+          "map50": 0.8985,
+          "recall25": 0.875
+        },
+        "80": {
+          "frames": 52,
+          "map50": 0.9619,
+          "recall25": 0.9511
+        },
+        "90": {
+          "frames": 27,
+          "map50": 0.9242,
+          "recall25": 0.9032
+        },
+        "100": {
+          "frames": 49,
+          "map50": 0.8433,
+          "recall25": 0.8921
+        },
+        "110": {
+          "frames": 60,
+          "map50": 0.8806,
+          "recall25": 0.9167
+        },
+        "120": {
+          "frames": 78,
+          "map50": 0.71,
+          "recall25": 0.9411
+        },
+        "130": {
+          "frames": 79,
+          "map50": 0.9,
+          "recall25": 0.9446
+        }
+      },
+      "by_scale": {
+        "tiny_lt16px": {
+          "map50": 0.3831,
+          "recall25": 0.9043
+        },
+        "small_16_32px": {
+          "map50": 0.6702,
+          "recall25": 0.908
+        },
+        "medium_ge32px": {
+          "map50": 0.6747,
+          "recall25": 0.9665
+        }
+      },
+      "by_period": {
+        "Day": {
+          "frames": 183,
+          "map50": 0.7472,
+          "recall25": 0.899
+        },
+        "Night": {
+          "frames": 388,
+          "map50": 0.9442,
+          "recall25": 0.9372
+        }
+      },
+      "envelope_heatmap": {
+        "altitude_bands": [
+          "Low (60-70m)",
+          "Medium (80-100m)",
+          "High (110-130m)"
+        ],
+        "angle_bands": [
+          "Oblique (30\u00b0-40\u00b0)",
+          "Mid-Pitch (50\u00b0-60\u00b0)",
+          "Near-Nadir (70\u00b0-90\u00b0)"
+        ],
+        "matrix": [
+          [
+            0.9078,
+            0.8174,
+            0.8983
+          ],
+          [
+            0.7789,
+            0.916,
+            0.901
+          ],
+          [
+            0.9354,
+            0.9662,
+            0.7715
+          ]
+        ]
+      }
+    },
+    "yolo11s_p2_highres": {
+      "imgsz": 768,
+      "parameters": 9575552,
+      "official_yolo_test": {
+        "map50": 0.8696,
+        "map50_95": 0.5683,
+        "precision": 0.8405,
+        "recall": 0.8271,
+        "per_class_ap50": {
+          "Person": 0.9355,
+          "Car": 0.9734,
+          "Bicycle": 0.9156,
+          "OtherVehicle": 0.6538
+        }
+      },
+      "ignore_aware_operational": {
+        "map50": 0.8587,
+        "recall_at_conf25": 0.9372
+      },
+      "by_altitude": {
+        "60": {
+          "frames": 170,
+          "map50": 0.8092,
+          "recall25": 0.9563
+        },
+        "70": {
+          "frames": 56,
+          "map50": 0.929,
+          "recall25": 0.8836
+        },
+        "80": {
+          "frames": 52,
+          "map50": 0.9637,
+          "recall25": 0.9489
+        },
+        "90": {
+          "frames": 27,
+          "map50": 0.9396,
+          "recall25": 0.9073
+        },
+        "100": {
+          "frames": 49,
+          "map50": 0.8642,
+          "recall25": 0.9213
+        },
+        "110": {
+          "frames": 60,
+          "map50": 0.9215,
+          "recall25": 0.9144
+        },
+        "120": {
+          "frames": 78,
+          "map50": 0.696,
+          "recall25": 0.9621
+        },
+        "130": {
+          "frames": 79,
+          "map50": 0.8972,
+          "recall25": 0.9522
+        }
+      },
+      "by_scale": {
+        "tiny_lt16px": {
+          "map50": 0.4599,
+          "recall25": 0.9174
+        },
+        "small_16_32px": {
+          "map50": 0.6549,
+          "recall25": 0.9086
+        },
+        "medium_ge32px": {
+          "map50": 0.669,
+          "recall25": 0.9715
+        }
+      },
+      "by_period": {
+        "Day": {
+          "frames": 183,
+          "map50": 0.7664,
+          "recall25": 0.9069
+        },
+        "Night": {
+          "frames": 388,
+          "map50": 0.9625,
+          "recall25": 0.9468
+        }
+      },
+      "envelope_heatmap": {
+        "altitude_bands": [
+          "Low (60-70m)",
+          "Medium (80-100m)",
+          "High (110-130m)"
+        ],
+        "angle_bands": [
+          "Oblique (30\u00b0-40\u00b0)",
+          "Mid-Pitch (50\u00b0-60\u00b0)",
+          "Near-Nadir (70\u00b0-90\u00b0)"
+        ],
+        "matrix": [
+          [
+            0.936,
+            0.8141,
+            0.9398
+          ],
+          [
+            0.8064,
+            0.9554,
+            0.9251
+          ],
+          [
+            0.9478,
+            0.9707,
+            0.7869
+          ]
+        ]
+      }
+    }
+  },
+  "sahi_high_altitude": {
+    "model": "yolo11s_p2_highres",
+    "frames_110_130m": 217,
+    "single_pass_map50": 0.7873,
+    "single_pass_recall25": 0.9441,
+    "sahi_map50": 0.7918,
+    "sahi_recall25": 0.9503,
+    "tiny_lt16px_single_recall25": 0.9223,
+    "tiny_lt16px_sahi_recall25": 0.9319,
+    "tiny_lt16px_single_map50": 0.6272,
+    "tiny_lt16px_sahi_map50": 0.5207
+  }
+}
